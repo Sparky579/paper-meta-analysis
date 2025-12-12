@@ -1,0 +1,394 @@
+{
+    "data_characteristics": {
+        "Dimensionality": {
+            "1D_2D_Data": [
+                "1D Curve/Spectrum",
+                "2D Point Data/Cloud",
+                "2D Scalar Field",
+                "2D Spatial Distribution"
+            ],
+            "3D_Volumetric": [
+                "3D Anatomical/Medical Data",
+                "3D Geometric/Mesh Data",
+                "3D Point Cloud",
+                "3D Scalar/Vector Field",
+                "3D Surface/Terrain Models",
+                "3D Trajectories",
+                "Volumetric Data"
+            ],
+            "High_Dimensional": [
+                "High-Dimensional Data",
+                "High-Dimensional Feature Space",
+                "Hypergraph",
+                "Multidimensional Data",
+                "Tensor Data"
+            ]
+        },
+        "Temporal_and_Dynamic": {
+            "Time_Series": [
+                "Time Series Data",
+                "Multivariate Time Series",
+                "Streaming/Real-time Data",
+                "Uncertain Time Series"
+            ],
+            "Events_and_Sequences": [
+                "Event Sequence Data",
+                "Log/Trace Data",
+                "Temporal Event Data",
+                "Transactions"
+            ],
+            "Dynamic_Structures": [
+                "Dynamic/Evolving Graph",
+                "Dynamic Hierarchy",
+                "Time-Varying Data"
+            ]
+        },
+        "Network_and_Hierarchy": {
+            "Graphs": [
+                "Graph/Network Data",
+                "Directed/Undirected Graph",
+                "Bipartite/Multipartite Graph",
+                "Attributed Graph",
+                "Weighted Graph"
+            ],
+            "Trees": [
+                "Tree/Hierarchical Data",
+                "Phylogenetic Tree",
+                "Dendrogram Structures"
+            ]
+        },
+        "Spatial_and_Geospatial": {
+            "Geospatial": [
+                "Geospatial/Map Data",
+                "Trajectory/Movement Data",
+                "Urban/Traffic Data",
+                "Origin-Destination Data"
+            ],
+            "Spatio_Temporal": [
+                "Spatio-Temporal Data",
+                "Moving Objects/Regions"
+            ]
+        },
+        "Content_Types": {
+            "Text_and_Linguistics": [
+                "Text/Corpus Data",
+                "Document Collection",
+                "Natural Language",
+                "Word Embeddings",
+                "Topic Models"
+            ],
+            "Image_and_Video": [
+                "Image Data/Collection",
+                "Video Data",
+                "360-Degree Video",
+                "Microscopy/Medical Images"
+            ],
+            "Abstract_and_Models": [
+                "Abstract Data",
+                "Machine Learning Model Parameters/Weights",
+                "Algorithm/Simulation Output",
+                "Ensemble Data"
+            ]
+        },
+        "Properties": {
+            "Quality": [
+                "Uncertainty/Probabilistic Data",
+                "Missing/Incomplete Data",
+                "Noisy Data",
+                "Bias/Fairness Data"
+            ],
+            "Type": [
+                "Categorical/Nominal Data",
+                "Numerical/Quantitative Data",
+                "Heterogeneous/Mixed-Type Data",
+                "Tabular Data"
+            ]
+        }
+    },
+    "visual_paradigms": {
+        "Statistical_Charts": {
+            "Basic": [
+                "Bar Chart/Histogram",
+                "Line Chart/Graph",
+                "Pie/Donut Chart",
+                "Scatterplot",
+                "Area Chart",
+                "Box Plot/Violin Plot"
+            ],
+            "Complex": [
+                "Bubble Chart",
+                "Radar/Polar Chart",
+                "Streamgraph/ThemeRiver",
+                "Gantt Chart",
+                "Heatmap"
+            ]
+        },
+        "Network_and_Hierarchy_Vis": {
+            "Node_Link": [
+                "Node-Link Diagram",
+                "Force-Directed Layout",
+                "Arc Diagram",
+                "Edge Bundling"
+            ],
+            "Space_Filling": [
+                "Treemap",
+                "Sunburst Diagram",
+                "Icicle Plot",
+                "Circle Packing"
+            ],
+            "Matrix_Based": [
+                "Adjacency Matrix",
+                "Matrix View"
+            ],
+            "Flow": [
+                "Sankey Diagram",
+                "Alluvial Diagram",
+                "Flow Map"
+            ]
+        },
+        "Geospatial_Vis": {
+            "Maps": [
+                "Choropleth Map",
+                "Cartogram",
+                "Isarithmic/Contour Map",
+                "Dot Map",
+                "Symbol Map"
+            ],
+            "Projections": [
+                "2D Map Projection",
+                "Globe/Spherical View"
+            ]
+        },
+        "High_Dimensional_Vis": {
+            "Projections": [
+                "Dimensionality Reduction (MDS, t-SNE, PCA)",
+                "Scatterplot Matrix (SPLOM)",
+                "Parallel Coordinates"
+            ],
+            "Glyphs": [
+                "Star Glyphs",
+                "Chernoff Faces",
+                "Icon/Shape Encoding"
+            ]
+        },
+        "Interaction_Techniques": {
+            "Selection": [
+                "Brushing and Linking",
+                "Filtering",
+                "Zooming and Panning",
+                "Lensing/Magic Lens"
+            ],
+            "Manipulation": [
+                "Direct Manipulation",
+                "Focus + Context",
+                "Detail-on-Demand",
+                "Semantic Zooming"
+            ],
+            "Animation": [
+                "Animated Transitions",
+                "Data Videos",
+                "Scrollytelling"
+            ]
+        },
+        "3D_and_Immersive": {
+            "Environments": [
+                "Virtual Reality (VR)",
+                "Augmented Reality (AR)",
+                "Mixed Reality (MR)",
+                "Immersive Analytics"
+            ],
+            "Rendering": [
+                "Volume Rendering",
+                "Isosurface/Isocontour",
+                "3D Scatterplot/Graph"
+            ]
+        },
+        "AI_and_Model_Vis": {
+            "Interpretability": [
+                "Saliency Maps",
+                "Feature Visualization",
+                "Neural Network Architecture View",
+                "Confusion Matrix"
+            ]
+        }
+    },
+    "analytic_tasks": {
+        "Low_Level_Interaction": {
+            "Search_and_Filter": [
+                "Filter/Select",
+                "Retrieve/Lookup",
+                "Locate/Identify",
+                "Querying (Visual/NL)"
+            ],
+            "Navigation": [
+                "Browse/Explore",
+                "Zoom/Pan",
+                "Overview",
+                "Details-on-Demand"
+            ]
+        },
+        "High_Level_Analysis": {
+            "Comparison": [
+                "Compare (Trends, Groups, Models)",
+                "Differentiate/Distinguish",
+                "Discrepancy Detection"
+            ],
+            "Pattern_Discovery": [
+                "Cluster Analysis/Detection",
+                "Correlation/Association Analysis",
+                "Trend/Evolution Analysis",
+                "Outlier/Anomaly Detection"
+            ],
+            "Inference": [
+                "Hypothesis Generation/Testing",
+                "Causal Analysis",
+                "Prediction/Forecasting",
+                "Decision Making"
+            ]
+        },
+        "Model_Specific": {
+            "ML_Tasks": [
+                "Model Evaluation/Debugging",
+                "Feature Engineering/Selection",
+                "Training Monitoring",
+                "Bias/Fairness Assessment",
+                "Explainability/Interpretability"
+            ]
+        },
+        "Communication": {
+            "Presentation": [
+                "Storytelling",
+                "Reporting/Documentation",
+                "Annotation",
+                "Education/Learning"
+            ],
+            "Collaboration": [
+                "Collaborative Analysis",
+                "Knowledge Sharing",
+                "Provenance Tracking"
+            ]
+        },
+        "Data_Management": {
+            "Preparation": [
+                "Data Cleaning/Wrangling",
+                "Data Labeling/Annotation",
+                "Data Quality Assessment"
+            ]
+        }
+    },
+    "application_domains": {
+        "Life_Sciences": {
+            "Biology": [
+                "Genomics/Bioinformatics",
+                "Molecular Biology",
+                "Neuroscience/Connectomics",
+                "Ecology/Evolution"
+            ],
+            "Health": [
+                "Medicine/Clinical Research",
+                "Healthcare Informatics",
+                "Medical Imaging/Radiology",
+                "Epidemiology/Public Health"
+            ]
+        },
+        "Physical_Sciences": {
+            "Space": [
+                "Astronomy/Astrophysics",
+                "Cosmology"
+            ],
+            "Earth": [
+                "Meteorology/Climate Science",
+                "Geology/Oceanography",
+                "Environmental Science"
+            ],
+            "Matter": [
+                "Physics",
+                "Chemistry",
+                "Material Science"
+            ]
+        },
+        "Engineering_and_Tech": {
+            "Computing": [
+                "Artificial Intelligence/Machine Learning",
+                "Cybersecurity/Network Security",
+                "Software Engineering/DevOps",
+                "HCI/UX Research"
+            ],
+            "Industry": [
+                "Manufacturing",
+                "Transportation/Logistics",
+                "Architecture/Construction (AEC)",
+                "Energy/Power Grid"
+            ]
+        },
+        "Social_Sciences_and_Humanities": {
+            "Society": [
+                "Sociology",
+                "Political Science",
+                "Digital Humanities",
+                "History/Archaeology",
+                "Linguistics"
+            ],
+            "Urban": [
+                "Urban Planning",
+                "Smart Cities",
+                "Traffic Management"
+            ]
+        },
+        "Business_and_Finance": {
+            "Commerce": [
+                "Finance/Stock Market",
+                "Marketing/Sales",
+                "Business Intelligence",
+                "E-commerce"
+            ]
+        },
+        "Sports_and_Entertainment": {
+            "Leisure": [
+                "Sports Analytics",
+                "Game Analytics/Esports",
+                "Media/Journalism"
+            ]
+        }
+    },
+    "target_audience": {
+        "Domain_Experts": {
+            "Scientists": [
+                "Biologists/Medical Researchers",
+                "Physicists/Astronomers",
+                "Social Scientists/Historians"
+            ],
+            "Professionals": [
+                "Clinicians/Doctors",
+                "Engineers",
+                "Financial Analysts",
+                "Urban Planners"
+            ]
+        },
+        "Tech_Experts": {
+            "Developers": [
+                "Software Engineers",
+                "AI/ML Researchers & Practitioners",
+                "Data Scientists"
+            ]
+        },
+        "Decision_Makers": {
+            "Management": [
+                "Managers/Executives",
+                "Policy Makers",
+                "Stakeholders"
+            ]
+        },
+        "General_Audience": {
+            "Public": [
+                "Laypeople/General Public",
+                "Students/Learners",
+                "Patients"
+            ],
+            "Creators": [
+                "Designers/Artists",
+                "Journalists"
+            ]
+        }
+    }
+}

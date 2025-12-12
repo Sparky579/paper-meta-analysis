@@ -1,0 +1,1303 @@
+{
+  "name": "Taxonomy",
+  "children": [
+    {
+      "name": "data_characteristics",
+      "children": [
+        {
+          "name": "Dimensionality",
+          "children": [
+            {
+              "name": "1D_2D_Data",
+              "children": [
+                {
+                  "name": "1D Curve/Spectrum",
+                  "value": 19
+                },
+                {
+                  "name": "2D Point Data/Cloud",
+                  "value": 45
+                },
+                {
+                  "name": "2D Scalar Field",
+                  "value": 33
+                },
+                {
+                  "name": "2D Spatial Distribution",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "name": "3D_Volumetric",
+              "children": [
+                {
+                  "name": "3D Anatomical/Medical Data",
+                  "value": 11
+                },
+                {
+                  "name": "3D Geometric/Mesh Data",
+                  "value": 39
+                },
+                {
+                  "name": "3D Point Cloud",
+                  "value": 13
+                },
+                {
+                  "name": "3D Scalar/Vector Field",
+                  "value": 22
+                },
+                {
+                  "name": "3D Surface/Terrain Models",
+                  "value": 8
+                },
+                {
+                  "name": "3D Trajectories",
+                  "value": 17
+                },
+                {
+                  "name": "Volumetric Data",
+                  "value": 30
+                }
+              ]
+            },
+            {
+              "name": "High_Dimensional",
+              "children": [
+                {
+                  "name": "High-Dimensional Data",
+                  "value": 224
+                },
+                {
+                  "name": "High-Dimensional Feature Space",
+                  "value": 57
+                },
+                {
+                  "name": "Hypergraph",
+                  "value": 11
+                },
+                {
+                  "name": "Multidimensional Data",
+                  "value": 282
+                },
+                {
+                  "name": "Tensor Data",
+                  "value": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Temporal_and_Dynamic",
+          "children": [
+            {
+              "name": "Time_Series",
+              "children": [
+                {
+                  "name": "Time Series Data",
+                  "value": 87
+                },
+                {
+                  "name": "Multivariate Time Series",
+                  "value": 101
+                },
+                {
+                  "name": "Streaming/Real-time Data",
+                  "value": 45
+                },
+                {
+                  "name": "Uncertain Time Series",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "name": "Events_and_Sequences",
+              "children": [
+                {
+                  "name": "Event Sequence Data",
+                  "value": 119
+                },
+                {
+                  "name": "Log/Trace Data",
+                  "value": 68
+                },
+                {
+                  "name": "Temporal Event Data",
+                  "value": 27
+                },
+                {
+                  "name": "Transactions",
+                  "value": 5
+                }
+              ]
+            },
+            {
+              "name": "Dynamic_Structures",
+              "children": [
+                {
+                  "name": "Dynamic/Evolving Graph",
+                  "value": 55
+                },
+                {
+                  "name": "Dynamic Hierarchy",
+                  "value": 4
+                },
+                {
+                  "name": "Time-Varying Data",
+                  "value": 124
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Network_and_Hierarchy",
+          "children": [
+            {
+              "name": "Graphs",
+              "children": [
+                {
+                  "name": "Graph/Network Data",
+                  "value": 242
+                },
+                {
+                  "name": "Directed/Undirected Graph",
+                  "value": 27
+                },
+                {
+                  "name": "Bipartite/Multipartite Graph",
+                  "value": 13
+                },
+                {
+                  "name": "Attributed Graph",
+                  "value": 44
+                },
+                {
+                  "name": "Weighted Graph",
+                  "value": 11
+                }
+              ]
+            },
+            {
+              "name": "Trees",
+              "children": [
+                {
+                  "name": "Tree/Hierarchical Data",
+                  "value": 134
+                },
+                {
+                  "name": "Phylogenetic Tree",
+                  "value": 2
+                },
+                {
+                  "name": "Dendrogram Structures",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spatial_and_Geospatial",
+          "children": [
+            {
+              "name": "Geospatial",
+              "children": [
+                {
+                  "name": "Geospatial/Map Data",
+                  "value": 143
+                },
+                {
+                  "name": "Trajectory/Movement Data",
+                  "value": 69
+                },
+                {
+                  "name": "Urban/Traffic Data",
+                  "value": 7
+                },
+                {
+                  "name": "Origin-Destination Data",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "name": "Spatio_Temporal",
+              "children": [
+                {
+                  "name": "Spatio-Temporal Data",
+                  "value": 149
+                },
+                {
+                  "name": "Moving Objects/Regions",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Content_Types",
+          "children": [
+            {
+              "name": "Text_and_Linguistics",
+              "children": [
+                {
+                  "name": "Text/Corpus Data",
+                  "value": 174
+                },
+                {
+                  "name": "Document Collection",
+                  "value": 33
+                },
+                {
+                  "name": "Natural Language",
+                  "value": 9
+                },
+                {
+                  "name": "Word Embeddings",
+                  "value": 8
+                },
+                {
+                  "name": "Topic Models",
+                  "value": 10
+                }
+              ]
+            },
+            {
+              "name": "Image_and_Video",
+              "children": [
+                {
+                  "name": "Image Data/Collection",
+                  "value": 51
+                },
+                {
+                  "name": "Video Data",
+                  "value": 33
+                },
+                {
+                  "name": "360-Degree Video",
+                  "value": 1
+                },
+                {
+                  "name": "Microscopy/Medical Images",
+                  "value": 12
+                }
+              ]
+            },
+            {
+              "name": "Abstract_and_Models",
+              "children": [
+                {
+                  "name": "Abstract Data",
+                  "value": 183
+                },
+                {
+                  "name": "Machine Learning Model Parameters/Weights",
+                  "value": 48
+                },
+                {
+                  "name": "Algorithm/Simulation Output",
+                  "value": 138
+                },
+                {
+                  "name": "Ensemble Data",
+                  "value": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Properties",
+          "children": [
+            {
+              "name": "Quality",
+              "children": [
+                {
+                  "name": "Uncertainty/Probabilistic Data",
+                  "value": 67
+                },
+                {
+                  "name": "Missing/Incomplete Data",
+                  "value": 14
+                },
+                {
+                  "name": "Noisy Data",
+                  "value": 8
+                },
+                {
+                  "name": "Bias/Fairness Data",
+                  "value": 10
+                }
+              ]
+            },
+            {
+              "name": "Type",
+              "children": [
+                {
+                  "name": "Categorical/Nominal Data",
+                  "value": 83
+                },
+                {
+                  "name": "Numerical/Quantitative Data",
+                  "value": 84
+                },
+                {
+                  "name": "Heterogeneous/Mixed-Type Data",
+                  "value": 146
+                },
+                {
+                  "name": "Tabular Data",
+                  "value": 327
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "visual_paradigms",
+      "children": [
+        {
+          "name": "Statistical_Charts",
+          "children": [
+            {
+              "name": "Basic",
+              "children": [
+                {
+                  "name": "Bar Chart/Histogram",
+                  "value": 117
+                },
+                {
+                  "name": "Line Chart/Graph",
+                  "value": 103
+                },
+                {
+                  "name": "Pie/Donut Chart",
+                  "value": 9
+                },
+                {
+                  "name": "Scatterplot",
+                  "value": 150
+                },
+                {
+                  "name": "Area Chart",
+                  "value": 10
+                },
+                {
+                  "name": "Box Plot/Violin Plot",
+                  "value": 50
+                }
+              ]
+            },
+            {
+              "name": "Complex",
+              "children": [
+                {
+                  "name": "Bubble Chart",
+                  "value": 10
+                },
+                {
+                  "name": "Radar/Polar Chart",
+                  "value": 10
+                },
+                {
+                  "name": "Streamgraph/ThemeRiver",
+                  "value": 21
+                },
+                {
+                  "name": "Gantt Chart",
+                  "value": 56
+                },
+                {
+                  "name": "Heatmap",
+                  "value": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Network_and_Hierarchy_Vis",
+          "children": [
+            {
+              "name": "Node_Link",
+              "children": [
+                {
+                  "name": "Node-Link Diagram",
+                  "value": 273
+                },
+                {
+                  "name": "Force-Directed Layout",
+                  "value": 69
+                },
+                {
+                  "name": "Arc Diagram",
+                  "value": 8
+                },
+                {
+                  "name": "Edge Bundling",
+                  "value": 25
+                }
+              ]
+            },
+            {
+              "name": "Space_Filling",
+              "children": [
+                {
+                  "name": "Treemap",
+                  "value": 37
+                },
+                {
+                  "name": "Sunburst Diagram",
+                  "value": 19
+                },
+                {
+                  "name": "Icicle Plot",
+                  "value": 7
+                },
+                {
+                  "name": "Circle Packing",
+                  "value": 19
+                }
+              ]
+            },
+            {
+              "name": "Matrix_Based",
+              "children": [
+                {
+                  "name": "Adjacency Matrix",
+                  "value": 22
+                },
+                {
+                  "name": "Matrix View",
+                  "value": 52
+                }
+              ]
+            },
+            {
+              "name": "Flow",
+              "children": [
+                {
+                  "name": "Sankey Diagram",
+                  "value": 39
+                },
+                {
+                  "name": "Alluvial Diagram",
+                  "value": 16
+                },
+                {
+                  "name": "Flow Map",
+                  "value": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Geospatial_Vis",
+          "children": [
+            {
+              "name": "Maps",
+              "children": [
+                {
+                  "name": "Choropleth Map",
+                  "value": 75
+                },
+                {
+                  "name": "Cartogram",
+                  "value": 11
+                },
+                {
+                  "name": "Isarithmic/Contour Map",
+                  "value": 26
+                },
+                {
+                  "name": "Dot Map",
+                  "value": 8
+                },
+                {
+                  "name": "Symbol Map",
+                  "value": 17
+                }
+              ]
+            },
+            {
+              "name": "Projections",
+              "children": [
+                {
+                  "name": "2D Map Projection",
+                  "value": 19
+                },
+                {
+                  "name": "Globe/Spherical View",
+                  "value": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "High_Dimensional_Vis",
+          "children": [
+            {
+              "name": "Projections",
+              "children": [
+                {
+                  "name": "Dimensionality Reduction (MDS, t-SNE, PCA)",
+                  "value": 165
+                },
+                {
+                  "name": "Scatterplot Matrix (SPLOM)",
+                  "value": 73
+                },
+                {
+                  "name": "Parallel Coordinates",
+                  "value": 41
+                }
+              ]
+            },
+            {
+              "name": "Glyphs",
+              "children": [
+                {
+                  "name": "Star Glyphs",
+                  "value": 16
+                },
+                {
+                  "name": "Chernoff Faces",
+                  "value": 5
+                },
+                {
+                  "name": "Icon/Shape Encoding",
+                  "value": 117
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Interaction_Techniques",
+          "children": [
+            {
+              "name": "Selection",
+              "children": [
+                {
+                  "name": "Brushing and Linking",
+                  "value": 501
+                },
+                {
+                  "name": "Filtering",
+                  "value": 54
+                },
+                {
+                  "name": "Zooming and Panning",
+                  "value": 12
+                },
+                {
+                  "name": "Lensing/Magic Lens",
+                  "value": 29
+                }
+              ]
+            },
+            {
+              "name": "Manipulation",
+              "children": [
+                {
+                  "name": "Direct Manipulation",
+                  "value": 143
+                },
+                {
+                  "name": "Focus + Context",
+                  "value": 109
+                },
+                {
+                  "name": "Detail-on-Demand",
+                  "value": 46
+                },
+                {
+                  "name": "Semantic Zooming",
+                  "value": 55
+                }
+              ]
+            },
+            {
+              "name": "Animation",
+              "children": [
+                {
+                  "name": "Animated Transitions",
+                  "value": 57
+                },
+                {
+                  "name": "Data Videos",
+                  "value": 15
+                },
+                {
+                  "name": "Scrollytelling",
+                  "value": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "3D_and_Immersive",
+          "children": [
+            {
+              "name": "Environments",
+              "children": [
+                {
+                  "name": "Virtual Reality (VR)",
+                  "value": 19
+                },
+                {
+                  "name": "Augmented Reality (AR)",
+                  "value": 39
+                },
+                {
+                  "name": "Mixed Reality (MR)",
+                  "value": 4
+                },
+                {
+                  "name": "Immersive Analytics",
+                  "value": 109
+                }
+              ]
+            },
+            {
+              "name": "Rendering",
+              "children": [
+                {
+                  "name": "Volume Rendering",
+                  "value": 62
+                },
+                {
+                  "name": "Isosurface/Isocontour",
+                  "value": 20
+                },
+                {
+                  "name": "3D Scatterplot/Graph",
+                  "value": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AI_and_Model_Vis",
+          "children": [
+            {
+              "name": "Interpretability",
+              "children": [
+                {
+                  "name": "Saliency Maps",
+                  "value": 15
+                },
+                {
+                  "name": "Feature Visualization",
+                  "value": 43
+                },
+                {
+                  "name": "Neural Network Architecture View",
+                  "value": 9
+                },
+                {
+                  "name": "Confusion Matrix",
+                  "value": 7
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "analytic_tasks",
+      "children": [
+        {
+          "name": "Low_Level_Interaction",
+          "children": [
+            {
+              "name": "Search_and_Filter",
+              "children": [
+                {
+                  "name": "Filter/Select",
+                  "value": 56
+                },
+                {
+                  "name": "Retrieve/Lookup",
+                  "value": 63
+                },
+                {
+                  "name": "Locate/Identify",
+                  "value": 93
+                },
+                {
+                  "name": "Querying (Visual/NL)",
+                  "value": 54
+                }
+              ]
+            },
+            {
+              "name": "Navigation",
+              "children": [
+                {
+                  "name": "Browse/Explore",
+                  "value": 578
+                },
+                {
+                  "name": "Zoom/Pan",
+                  "value": 3
+                },
+                {
+                  "name": "Overview",
+                  "value": 125
+                },
+                {
+                  "name": "Details-on-Demand",
+                  "value": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "High_Level_Analysis",
+          "children": [
+            {
+              "name": "Comparison",
+              "children": [
+                {
+                  "name": "Compare (Trends, Groups, Models)",
+                  "value": 632
+                },
+                {
+                  "name": "Differentiate/Distinguish",
+                  "value": 38
+                },
+                {
+                  "name": "Discrepancy Detection",
+                  "value": 62
+                }
+              ]
+            },
+            {
+              "name": "Pattern_Discovery",
+              "children": [
+                {
+                  "name": "Cluster Analysis/Detection",
+                  "value": 375
+                },
+                {
+                  "name": "Correlation/Association Analysis",
+                  "value": 351
+                },
+                {
+                  "name": "Trend/Evolution Analysis",
+                  "value": 298
+                },
+                {
+                  "name": "Outlier/Anomaly Detection",
+                  "value": 97
+                }
+              ]
+            },
+            {
+              "name": "Inference",
+              "children": [
+                {
+                  "name": "Hypothesis Generation/Testing",
+                  "value": 268
+                },
+                {
+                  "name": "Causal Analysis",
+                  "value": 154
+                },
+                {
+                  "name": "Prediction/Forecasting",
+                  "value": 62
+                },
+                {
+                  "name": "Decision Making",
+                  "value": 270
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Model_Specific",
+          "children": [
+            {
+              "name": "ML_Tasks",
+              "children": [
+                {
+                  "name": "Model Evaluation/Debugging",
+                  "value": 373
+                },
+                {
+                  "name": "Feature Engineering/Selection",
+                  "value": 90
+                },
+                {
+                  "name": "Training Monitoring",
+                  "value": 57
+                },
+                {
+                  "name": "Bias/Fairness Assessment",
+                  "value": 44
+                },
+                {
+                  "name": "Explainability/Interpretability",
+                  "value": 190
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Communication",
+          "children": [
+            {
+              "name": "Presentation",
+              "children": [
+                {
+                  "name": "Storytelling",
+                  "value": 128
+                },
+                {
+                  "name": "Reporting/Documentation",
+                  "value": 99
+                },
+                {
+                  "name": "Annotation",
+                  "value": 37
+                },
+                {
+                  "name": "Education/Learning",
+                  "value": 107
+                }
+              ]
+            },
+            {
+              "name": "Collaboration",
+              "children": [
+                {
+                  "name": "Collaborative Analysis",
+                  "value": 41
+                },
+                {
+                  "name": "Knowledge Sharing",
+                  "value": 34
+                },
+                {
+                  "name": "Provenance Tracking",
+                  "value": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Data_Management",
+          "children": [
+            {
+              "name": "Preparation",
+              "children": [
+                {
+                  "name": "Data Cleaning/Wrangling",
+                  "value": 64
+                },
+                {
+                  "name": "Data Labeling/Annotation",
+                  "value": 29
+                },
+                {
+                  "name": "Data Quality Assessment",
+                  "value": 61
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "application_domains",
+      "children": [
+        {
+          "name": "Life_Sciences",
+          "children": [
+            {
+              "name": "Biology",
+              "children": [
+                {
+                  "name": "Genomics/Bioinformatics",
+                  "value": 44
+                },
+                {
+                  "name": "Molecular Biology",
+                  "value": 37
+                },
+                {
+                  "name": "Neuroscience/Connectomics",
+                  "value": 21
+                },
+                {
+                  "name": "Ecology/Evolution",
+                  "value": 11
+                }
+              ]
+            },
+            {
+              "name": "Health",
+              "children": [
+                {
+                  "name": "Medicine/Clinical Research",
+                  "value": 90
+                },
+                {
+                  "name": "Healthcare Informatics",
+                  "value": 69
+                },
+                {
+                  "name": "Medical Imaging/Radiology",
+                  "value": 33
+                },
+                {
+                  "name": "Epidemiology/Public Health",
+                  "value": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Physical_Sciences",
+          "children": [
+            {
+              "name": "Space",
+              "children": [
+                {
+                  "name": "Astronomy/Astrophysics",
+                  "value": 12
+                },
+                {
+                  "name": "Cosmology",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "name": "Earth",
+              "children": [
+                {
+                  "name": "Meteorology/Climate Science",
+                  "value": 31
+                },
+                {
+                  "name": "Geology/Oceanography",
+                  "value": 56
+                },
+                {
+                  "name": "Environmental Science",
+                  "value": 21
+                }
+              ]
+            },
+            {
+              "name": "Matter",
+              "children": [
+                {
+                  "name": "Physics",
+                  "value": 67
+                },
+                {
+                  "name": "Chemistry",
+                  "value": 11
+                },
+                {
+                  "name": "Material Science",
+                  "value": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Engineering_and_Tech",
+          "children": [
+            {
+              "name": "Computing",
+              "children": [
+                {
+                  "name": "Artificial Intelligence/Machine Learning",
+                  "value": 361
+                },
+                {
+                  "name": "Cybersecurity/Network Security",
+                  "value": 92
+                },
+                {
+                  "name": "Software Engineering/DevOps",
+                  "value": 650
+                },
+                {
+                  "name": "HCI/UX Research",
+                  "value": 276
+                }
+              ]
+            },
+            {
+              "name": "Industry",
+              "children": [
+                {
+                  "name": "Manufacturing",
+                  "value": 30
+                },
+                {
+                  "name": "Transportation/Logistics",
+                  "value": 61
+                },
+                {
+                  "name": "Architecture/Construction (AEC)",
+                  "value": 10
+                },
+                {
+                  "name": "Energy/Power Grid",
+                  "value": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Social_Sciences_and_Humanities",
+          "children": [
+            {
+              "name": "Society",
+              "children": [
+                {
+                  "name": "Sociology",
+                  "value": 106
+                },
+                {
+                  "name": "Political Science",
+                  "value": 24
+                },
+                {
+                  "name": "Digital Humanities",
+                  "value": 117
+                },
+                {
+                  "name": "History/Archaeology",
+                  "value": 17
+                },
+                {
+                  "name": "Linguistics",
+                  "value": 12
+                }
+              ]
+            },
+            {
+              "name": "Urban",
+              "children": [
+                {
+                  "name": "Urban Planning",
+                  "value": 49
+                },
+                {
+                  "name": "Smart Cities",
+                  "value": 23
+                },
+                {
+                  "name": "Traffic Management",
+                  "value": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Business_and_Finance",
+          "children": [
+            {
+              "name": "Commerce",
+              "children": [
+                {
+                  "name": "Finance/Stock Market",
+                  "value": 37
+                },
+                {
+                  "name": "Marketing/Sales",
+                  "value": 19
+                },
+                {
+                  "name": "Business Intelligence",
+                  "value": 67
+                },
+                {
+                  "name": "E-commerce",
+                  "value": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sports_and_Entertainment",
+          "children": [
+            {
+              "name": "Leisure",
+              "children": [
+                {
+                  "name": "Sports Analytics",
+                  "value": 54
+                },
+                {
+                  "name": "Game Analytics/Esports",
+                  "value": 6
+                },
+                {
+                  "name": "Media/Journalism",
+                  "value": 110
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "target_audience",
+      "children": [
+        {
+          "name": "Domain_Experts",
+          "children": [
+            {
+              "name": "Scientists",
+              "children": [
+                {
+                  "name": "Biologists/Medical Researchers",
+                  "value": 116
+                },
+                {
+                  "name": "Physicists/Astronomers",
+                  "value": 38
+                },
+                {
+                  "name": "Social Scientists/Historians",
+                  "value": 446
+                }
+              ]
+            },
+            {
+              "name": "Professionals",
+              "children": [
+                {
+                  "name": "Clinicians/Doctors",
+                  "value": 78
+                },
+                {
+                  "name": "Engineers",
+                  "value": 67
+                },
+                {
+                  "name": "Financial Analysts",
+                  "value": 40
+                },
+                {
+                  "name": "Urban Planners",
+                  "value": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tech_Experts",
+          "children": [
+            {
+              "name": "Developers",
+              "children": [
+                {
+                  "name": "Software Engineers",
+                  "value": 146
+                },
+                {
+                  "name": "AI/ML Researchers & Practitioners",
+                  "value": 503
+                },
+                {
+                  "name": "Data Scientists",
+                  "value": 648
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Decision_Makers",
+          "children": [
+            {
+              "name": "Management",
+              "children": [
+                {
+                  "name": "Managers/Executives",
+                  "value": 52
+                },
+                {
+                  "name": "Policy Makers",
+                  "value": 18
+                },
+                {
+                  "name": "Stakeholders",
+                  "value": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "General_Audience",
+          "children": [
+            {
+              "name": "Public",
+              "children": [
+                {
+                  "name": "Laypeople/General Public",
+                  "value": 190
+                },
+                {
+                  "name": "Students/Learners",
+                  "value": 68
+                },
+                {
+                  "name": "Patients",
+                  "value": 6
+                }
+              ]
+            },
+            {
+              "name": "Creators",
+              "children": [
+                {
+                  "name": "Designers/Artists",
+                  "value": 255
+                },
+                {
+                  "name": "Journalists",
+                  "value": 53
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

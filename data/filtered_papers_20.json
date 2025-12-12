@@ -1,0 +1,533 @@
+[
+    {
+        "original_paper": {
+            "title": "Mesh2Brep: B-Rep Reconstruction via Robust Primitive Fitting and Intersection-Aware Constraints",
+            "abstract": "In boundary representation (B-rep) reconstruction for computer aided design (CAD) applications, it is still challenging with existing methods to distinguish primitives in the smoothly blended regions reasonably. Thus, intensive manual post-processing is always required for correcting the primitives and their neighboring relationships to obtain a valid B-rep solid, seriously preventing the efficiency. In this paper, we address these challenges by presenting two novel techniques. The first is to robustly extract primitives by iteratively estimating the probability distribution of the noise to eliminate outliers. The second is to present intersection-aware constraints, like tangency and collinearity constraints, to correctly obtain intersections between primitives, which have not been explored in existing methods to our knowledge. Therefore, we can effectively extract primitives, especially those blended smoothly, and obtain high-quality relationships between them. As a result, a valid B-rep model can be constructed without a lot of manual post-processing on topology correction, while not with existing methods. As a benefit, with our constructed B-rep models, their corresponding meshes can be intuitively and conveniently edited, which is quite useful in CAD applications. Experimental results show that our proposed B-rep construction method outperforms both classical and recent learning-based methods in terms of reconstruction efficiency and accuracy.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "Mesh2Brep: B-Rep Reconstruction via Robust Primitive Fitting and Intersection-Aware Constraints",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3525844",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Zeyu Shen",
+                    "id": "https://openalex.org/A5069532378"
+                },
+                {
+                    "name": "Mingyang Zhao",
+                    "id": "https://openalex.org/A5114949187"
+                },
+                {
+                    "name": "Dong\u2010Ming Yan",
+                    "id": "https://openalex.org/A5003969300"
+                },
+                {
+                    "name": "Wencheng Wang",
+                    "id": "https://openalex.org/A5100603825"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 1,
+            "concepts": [
+                "Computer science",
+                "Intersection (aeronautics)",
+                "Collinearity",
+                "Outlier",
+                "Representation (politics)"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "VAT: Visibility Aware Transformer for Fine-Grained Clothed Human Reconstruction",
+            "abstract": "In order to reconstruct 3D clothed human with accurate fine-grained details from sparse views, we propose a deep cooperating two-level global to fine-grained reconstruction framework that constructs robust global geometry to guide fine-grained geometry learning. The core of the framework is a novel visibility aware Transformer VAT, which bridges the two-level reconstruction architecture by connecting its global encoder and fine-grained decoder with two pixel-aligned implicit functions, respectively. The global encoder fuses semantic features of multiple views to integrate global geometric features. In the fine-grained decoder, visibility aware attention mechanism is designed to efficiently fuse multi-view and multi-scale features for mining fine-grained geometric features. The global encoder and fine-grained decoder are connected by a global embeding module to form a deep cooperation in the two-level framework, which provides global geometric embedding as a query guidance for calculating visibility aware attention in the fine-grained decoder. In addition, to extract highly aligned multi-scale features for the two-level reconstruction architecture, we design an image feature extractor MSUNet, which establishes strong semantic connections between different scales at minimal cost. Our proposed framework is end-to-end trainable, with all modules jointly optimized. We validate the effectiveness of our framework on public benchmarks, and experimental results demonstrate that our method has significant advantages over state-of-the-art methods in terms of both fine-grained performance and generalization.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "VAT: Visibility Aware Transformer for Fine-Grained Clothed Human Reconstruction",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3528021",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Xiaoyan Zhang",
+                    "id": "https://openalex.org/A5068068982"
+                },
+                {
+                    "name": "Zibin Zhu",
+                    "id": "https://openalex.org/A5100834296"
+                },
+                {
+                    "name": "Hong Xie",
+                    "id": "https://openalex.org/A5109448450"
+                },
+                {
+                    "name": "Sisi Ren",
+                    "id": "https://openalex.org/A5114062734"
+                },
+                {
+                    "name": "Jianmin Jiang",
+                    "id": "https://openalex.org/A5005727907"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 1,
+            "concepts": [
+                "Computer science",
+                "Artificial intelligence",
+                "Visibility",
+                "Encoder",
+                "Embedding"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "Towards Voronoi Diagrams of Surface Patches",
+            "abstract": "Extraction of a high-fidelity 3D medial axis is a crucial operation in CAD. When dealing with a polygonal model as input, ensuring accuracy and tidiness becomes challenging due to discretization errors inherent in the mesh surface. Commonly, existing approaches yield medial-axis surfaces with various artifacts, including zigzag boundaries, bumpy surfaces, unwanted spikes, and non-smooth stitching curves. Considering that the surface of a CAD model can be easily decomposed into a collection of surface patches, its 3D medial axis can be extracted by computing the Voronoi diagram of these surface patches, where each surface patch serves as a generator. However, no solver currently exists for accurately computing such an extended Voronoi diagram. Under the assumption that each generator defines a linear distance field over a sufficiently small range, our approach operates by tetrahedralizing the region of interest and computing the medial axis within each tetrahedral element. Just as SurfaceVoronoi computes surface-based Voronoi diagrams by cutting a 3D prism with 3D planes (each plane encodes a linear field in a triangle), the key operation in this paper is to conduct the hyperplane cutting process in 4D, where each hyperplane encodes a linear field in a tetrahedron. In comparison with the state-of-the-art, our algorithm produces better outcomes. Furthermore, it can also be used to compute the offset surface.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "Towards Voronoi Diagrams of Surface Patches",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3531445",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Pengfei Wang",
+                    "id": "https://openalex.org/A5079619510"
+                },
+                {
+                    "name": "J. Song",
+                    "id": "https://openalex.org/A5085696968"
+                },
+                {
+                    "name": "Lei Wang",
+                    "id": "https://openalex.org/A5058772567"
+                },
+                {
+                    "name": "Shiqing Xin",
+                    "id": "https://openalex.org/A5062030077"
+                },
+                {
+                    "name": "Dong\u2010Ming Yan",
+                    "id": "https://openalex.org/A5003969300"
+                },
+                {
+                    "name": "Shuangmin Chen",
+                    "id": "https://openalex.org/A5049236113"
+                },
+                {
+                    "name": "Changhe Tu",
+                    "id": "https://openalex.org/A5087472282"
+                },
+                {
+                    "name": "Wenping Wang",
+                    "id": "https://openalex.org/A5100668416"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 2,
+            "concepts": [
+                "Voronoi diagram",
+                "Computer science",
+                "Surface (topology)",
+                "Visualization",
+                "Computational geometry"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "DDF-ISM: Internal Structure Modeling of Human Head Using Probabilistic Directed Distance Field",
+            "abstract": "The increasing interest surrounding 3D human heads for digital avatars and simulations has highlighted the need for accurate internal modeling rather than solely focusing on external approximations. Existing approaches rely on traditional optimization techniques applied to explicit 3D representations like point clouds and meshes, leading to computational inefficiencies and challenges in capturing local geometric features. To tackle these problems, we propose a novel modeling method called DDF-ISM. It leverages a probabilistic Directed Distance Field for Internal Structure Modeling, facilitating efficient and anatomically accurate deformation of different parts of the human head. DDF-ISM comprises two key components: 1) a probabilistic DDF network for implicit representation of the target model to provide crucial local geometric information, and 2) a conditioned deformation network guided by the local geometry. Additionally, we introduce a large-scale dataset of human heads with internal structures derived from high-quality Computed Tomography (CT) scans, along with well-designed template models encompassing skull, mandible, brain, and head surface. Evaluation on this dataset showcases the superiority of our approach over existing methods, exhibiting superior performance in both modeling quality and efficiency.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "DDF-ISM: Internal Structure Modeling of Human Head Using Probabilistic Directed Distance Field",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3530484",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Zhuoman Liu",
+                    "id": "https://openalex.org/A5083187220"
+                },
+                {
+                    "name": "Yan Luximon",
+                    "id": "https://openalex.org/A5083045543"
+                },
+                {
+                    "name": "Wei Lin Ng",
+                    "id": "https://openalex.org/A5056646841"
+                },
+                {
+                    "name": "Eric Chung",
+                    "id": "https://openalex.org/A5043721518"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 1,
+            "concepts": [
+                "Computer science",
+                "Probabilistic logic",
+                "Field (mathematics)",
+                "Artificial intelligence",
+                "Head (geology)"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "Towards Photorealistic Portrait Style Transfer in Unconstrained Conditions",
+            "abstract": "We present a photorealistic portrait style transfer approach that allows for producing high-quality results in previously challenging unconstrained conditions, e.g., large facial perspective difference between portraits, faces with complex illumination (e.g., shadow and highlight) and occlusion, and can test without portrait parsing masks. We achieve this by developing a framework to learn robust dense correspondence across portraits for semantically aligned style transfer, where a regional style contrastive learning strategy is devised to boost the effectiveness of semantic-aware style transfer while enhancing the robustness to complex illumination. Extensive experiments demonstrate the superiority of our method.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "Towards Photorealistic Portrait Style Transfer in Unconstrained Conditions",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3529751",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Xinbo Wang",
+                    "id": "https://openalex.org/A5100762077"
+                },
+                {
+                    "name": "Qing Zhang",
+                    "id": "https://openalex.org/A5100358770"
+                },
+                {
+                    "name": "Yongwei Nie",
+                    "id": "https://openalex.org/A5083221103"
+                },
+                {
+                    "name": "Wei\u2010Shi Zheng",
+                    "id": "https://openalex.org/A5108050904"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 1,
+            "concepts": [
+                "Computer science",
+                "Style (visual arts)",
+                "Computer graphics (images)",
+                "Portrait",
+                "Non-photorealistic rendering"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "Semantics-Aware Avatar Locomotion Adaption for Indoor Cross-Scene AR Telepresence",
+            "abstract": "Geographically dispersed users often rely on virtual avatars as intermediaries to facilitate interactive communication and collaboration. However, existing methods for augmented reality (AR) telepresence applications exhibit limitations, including restricted movement within confined sub-areas, lack of smooth transitions, and the necessity for manually establishing object mapping between dissimilar environments. We present a novel interactive AR framework for virtual avatar locomotion adaption while preserving semantic coherence across dissimilar indoor scenes. Initially, we conduct a preliminary user study to identify key attributes influencing preferred avatar movement. These attributes are quantified as features, and a dataset of user annotations on avatar movements is created. Based on the user interaction and scene configurations, we employ a deep reinforcement learning neural network to guide the avatar to the ideal position while maximizing semantic coherence. We validate our proposed framework through simulations and user studies by implementing an AR-based 3D telepresence prototype, demonstrating the efficacy of our framework in conveying user intentions across dissimilar environments, enabling natural and immersive 3D telepresence interactions.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "Semantics-Aware Avatar Locomotion Adaption for Indoor Cross-Scene AR Telepresence",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3525697",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Yi-Jun Li",
+                    "id": "https://openalex.org/A5100447649"
+                },
+                {
+                    "name": "Haiyuan Yang",
+                    "id": "https://openalex.org/A5068099927"
+                },
+                {
+                    "name": "Wang Shu",
+                    "id": "https://openalex.org/A5101713404"
+                },
+                {
+                    "name": "Miao Wang",
+                    "id": "https://openalex.org/A5100415842"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 1,
+            "concepts": [
+                "Avatar",
+                "Computer science",
+                "Human\u2013computer interaction",
+                "Virtual reality",
+                "Semantics (computer science)"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "Neural RGB-D Surface Reconstruction",
+            "abstract": "Obtaining high-quality 3D reconstructions of room-scale scenes is of paramount importance for upcoming applications in AR or VR. These range from mixed reality applications for teleconferencing, virtual measuring, virtual room planing, to robotic applications. While current volume-based view synthesis methods that use neural radiance fields (NeRFs) show promising results in reproducing the appearance of an object or scene, they do not reconstruct an actual surface. The volumetric representation of the surface based on densities leads to artifacts when a surface is extracted using Marching Cubes, since during optimization, densities are accumulated along the ray and are not used at a single sample point in isolation. Instead of this volumetric representation of the surface, we propose to represent the surface using an implicit function (truncated signed distance function). We show how to incorporate this representation in the NeRF framework, and extend it to use depth measurements from a commodity RGB-D sensor, such as a Kinect. In addition, we propose a pose and camera re-finement technique which improves the overall reconstruction quality. In contrast to concurrent work on integrating depth priors in NeRF which concentrates on novel view synthesis, our approach is able to reconstruct high-quality, metrical 3D reconstructions.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "Scalable and High-Quality Neural Implicit Representation for 3D Reconstruction",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/cvpr52688.2022.00619",
+            "publication_year": 2022,
+            "authors": [
+                {
+                    "name": "Dejan Azinovi\u0107",
+                    "id": "https://openalex.org/A5112853545"
+                },
+                {
+                    "name": "Ricardo Martin-Brualla",
+                    "id": "https://openalex.org/A5054383242"
+                },
+                {
+                    "name": "Dan B Goldman",
+                    "id": "https://openalex.org/A5091387733"
+                },
+                {
+                    "name": "Matthias NieBner",
+                    "id": "https://openalex.org/A5058195612"
+                },
+                {
+                    "name": "Justus Thies",
+                    "id": "https://openalex.org/A5036392768"
+                }
+            ],
+            "venue": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+            "cited_by_count": 252,
+            "concepts": [
+                "Computer science",
+                "Artificial intelligence",
+                "Computer vision",
+                "RGB color model",
+                "Surface (topology)"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "Progressive Knowledge Transfer Network Based on Human Visual Perception Mechanism for No-Reference Point Cloud Quality Assessment",
+            "abstract": "Point cloud perceptual quality assessment plays a critical role in many applications, including compression and communication. We propose PKT-PCQA, a point-based no-reference point cloud quality assessment deep learning network that emulates the human visual system by using progressive knowledge transfer to convert coarse-grained quality classification knowledge into a fine-grained quality prediction task. PKT-PCQA exploits local and global features, as well as an attention mechanism based on spatial and channel attention modules. Experiments on three large and independent point cloud assessment datasets show that PKT-PCQA outperforms existing no-reference and reduced-reference point cloud quality assessment methods and achieves better or similar performance compared to several State-of-the-Art full-reference methods.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "Progressive Knowledge Transfer Network Based on Human Visual Perception Mechanism for No-Reference Point Cloud Quality Assessment",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3532651",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Honglei Su",
+                    "id": "https://openalex.org/A5090224500"
+                },
+                {
+                    "name": "Yiyun Liu",
+                    "id": "https://openalex.org/A5101456017"
+                },
+                {
+                    "name": "Qi Liu",
+                    "id": "https://openalex.org/A5100666055"
+                },
+                {
+                    "name": "Hui Yuan",
+                    "id": "https://openalex.org/A5071576848"
+                },
+                {
+                    "name": "Raouf Hamzaoui",
+                    "id": "https://openalex.org/A5025449942"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 4,
+            "concepts": [
+                "Computer science",
+                "Point cloud",
+                "Cloud computing",
+                "Mechanism (biology)",
+                "Quality assessment"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "Unpaired 3D Shape-to-Shape Translation via Gradient-Guided Triplane Diffusion",
+            "abstract": "Unpaired shape-to-shape translation refers to the task of transforming the geometry and semantics of an input shape into a new shape domain without paired training data. Previous methods utilize GAN-based architectures to perform shape translation, employing adversarial training to transform the source shape encoding into the target domain in the low-dimensional latent feature space. However, these methods encounter difficulties in generating diverse and high-quality results, as they often suffer from issues such as \"mode collapse\". This leads to limited generation diversity and makes it challenging to find an accurate latent code that adequately represents the input shape. In this article, we achieve unpaired shape-to-shape translation via a triplane diffusion model, in which we factorize 3D objects into triplane representations and conduct a diffusion process on these representations to accomplish shape domain transformation. We observe that by adding an appropriate amount of noise to an input object during the forward diffusion process, domain-specific shape structures are smoothed out while the overall structure is still preserved. Subsequently, we progressively remove the noise via an unconditional diffusion model trained on the target shape domain in the reverse diffusion process. This allows us to obtain a denoised output that retains the structural similarities of the source input while aligning with the distribution of the target shape domain. During this process, we propose two gradient-based guidance mechanisms to guide the translation process to guarantee more faithful results during the denoising process. We conduct extensive experiments on different shape domains, and the experimental results demonstrate that our method achieves superior shape fidelity with high quality compared to current state-of-the-art baselines.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "Unpaired 3D Shape-to-Shape Translation via Gradient-Guided Triplane Diffusion",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3535531",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Wenxiao Zhang",
+                    "id": "https://openalex.org/A5042674424"
+                },
+                {
+                    "name": "Hossein Rahmani",
+                    "id": "https://openalex.org/A5101524297"
+                },
+                {
+                    "name": "Jun Liu",
+                    "id": "https://openalex.org/A5100361857"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 1,
+            "concepts": [
+                "Computer science",
+                "Translation (biology)",
+                "Diffusion",
+                "Artificial intelligence",
+                "Computer vision"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "Neck Goes VRrr: Reducing Rotation-Induced Virtual Reality Sickness Through Neck Muscle Vibrations",
+            "abstract": "With the widespread use of virtual reality (VR), VR sickness is becoming a key barrier for users to have prolonged VR experience. To alleviate VR sickness, researchers focused on reducing sensory mismatch by aligning the visual information with other sensory cues during the VR experience. We present a wearable haptic interface enabling neck muscle vibration (NMV) with a multi-stimulus configuration. NMV's vibration on muscle spindles causes a haptic proprioceptive illusion of muscle stretch. Through NMV, we provide a simulated sensation of neck rotation to users without physically rotating the neck. For a left and right rotation on the yaw axis, we vibrated the sternocleidomastoid (SCM) muscles and splenius capitis (SC) muscles. Our lightweight interface vibrates different combinations of actuators on the left and right SCM and SC muscles to deliver multi-stimulus NMV in a desired illusory direction. We found that NMV sensation differs among individuals and is less effective during neck rotation. Based on these results, we developed a calibration and rendering process for NMV using real-time VR rotation information with varying viewpoint control. Our evaluation, which used a VR scene mimicking a common VR experience, showed that NMV effectively reduces rotation-induced VR sickness and improves the overall VR experience, such as presence.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "Neck Goes VRrr: Reducing Rotation-Induced Virtual Reality Sickness Through Neck Muscle Vibrations",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3535942",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Kun-Woo Song",
+                    "id": "https://openalex.org/A5101600286"
+                },
+                {
+                    "name": "Sang Ho Yoon",
+                    "id": "https://openalex.org/A5067880199"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 3,
+            "concepts": [
+                "Virtual reality",
+                "Computer science",
+                "Rotation (mathematics)",
+                "Computer graphics (images)",
+                "Human\u2013computer interaction"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "Pre-filtered by blocklist keywords",
+            "category": "Graphics/Other"
+        }
+    },
+    {
+        "original_paper": {
+            "title": "PointCG: Self-Supervised Point Cloud Learning via Joint Completion and Generation",
+            "abstract": "The core of self-supervised point cloud learning lies in setting up appropriate pretext tasks, to construct a pre-training framework that enables the encoder to perceive 3D objects effectively. In this article, we integrate two prevalent methods, masked point modeling (MPM) and 3D-to-2D generation, as pretext tasks within a pre-training framework. We leverage the spatial awareness and precise supervision offered by these two methods to address their respective limitations: ambiguous supervision signals and insensitivity to geometric information. Specifically, the proposed framework, abbreviated as PointCG, consists of a Hidden Point Completion (HPC) module and an Arbitrary-view Image Generation (AIG) module. We first capture visible points from arbitrary views as inputs by removing hidden points. Then, HPC extracts representations of the inputs with an encoder and completes the entire shape with a decoder, while AIG is used to generate rendered images based on the visible points' representations. Extensive experiments demonstrate the superiority of the proposed method over the baselines in various downstream tasks. Our code will be made available upon acceptance.",
+            "publication_date": "Oct. 2025",
+            "issue": "10",
+            "volume": "31",
+            "original_title": "PointCG: Self-Supervised Point Cloud Learning via Joint Completion and Generation",
+            "source": "OpenAlex",
+            "doi": "https://doi.org/10.1109/tvcg.2025.3526257",
+            "publication_year": 2025,
+            "authors": [
+                {
+                    "name": "Yun Liu",
+                    "id": "https://openalex.org/A5101503278"
+                },
+                {
+                    "name": "Li Peng",
+                    "id": "https://openalex.org/A5114888809"
+                },
+                {
+                    "name": "Xuefeng Yan",
+                    "id": "https://openalex.org/A5010801486"
+                },
+                {
+                    "name": "Liangliang Nan",
+                    "id": "https://openalex.org/A5027616562"
+                },
+                {
+                    "name": "Bing Wang",
+                    "id": "https://openalex.org/A5040568223"
+                },
+                {
+                    "name": "Honghua Chen",
+                    "id": "https://openalex.org/A5000619646"
+                },
+                {
+                    "name": "Lina Gong",
+                    "id": "https://openalex.org/A5027202117"
+                },
+                {
+                    "name": "Wei Zhao",
+                    "id": "https://openalex.org/A5109762354"
+                },
+                {
+                    "name": "Mingqiang Wei",
+                    "id": "https://openalex.org/A5051555459"
+                }
+            ],
+            "venue": "IEEE Transactions on Visualization and Computer Graphics",
+            "cited_by_count": 1,
+            "concepts": [
+                "Computer science",
+                "Point cloud",
+                "Cloud computing",
+                "Joint (building)",
+                "Point (geometry)"
+            ]
+        },
+        "analysis": {
+            "decision": "DISCARD",
+            "reason": "This paper focuses on self-supervised learning for 3D point cloud completion and rendering of 3D objects into 2D images, which falls under computer graphics and 3D computer vision, not information visualization or visual analytics of abstract data.",
+            "category": "Computer Graphics"
+        }
+    }
+]
